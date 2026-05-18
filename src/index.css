@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+* { box-sizing: border-box; }
+body { font-family: 'Inter', sans-serif; background-color: #FDF6F0; color: #5D2E0C; margin: 0; }
+h1,h2,h3,h4 { font-family: 'Oswald', sans-serif; }

@@ -1,0 +1,25 @@
+export const business = {
+  name: "Natural Glo & Go",
+  tagline: "Glow From the Inside Out.",
+  subtagline: "Mobile aesthetics in Guelph, ON. Spray tans, laser hair removal & more — we come to you.",
+  phone: "+15197674911",
+  phoneDisplay: "📞 519-767-4911",
+  city: "Guelph, ON",
+  address: "Serving Guelph & Surrounding Area",
+  instagram: "https://instagram.com/natural_glo_aesthetics",
+  facebook: "https://facebook.com/naturalgloandgo",
+  hours: "By Appointment · 7 Days a Week",
+  rating: "4.8",
+  reviewCount: "40+",
+  services: [
+    { id: "spray-tan", name: "Organic Spray Tan", description: "Custom airbrush tans using certified organic solutions. Choose from light bronze to deep golden — streak-free, natural results that last 7–10 days.", image: "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?w=800&q=80", price: "From $45" },
+    { id: "laser-hair", name: "Laser Hair Removal", description: "Smooth, lasting results with professional laser hair removal. Safe for all skin types. Packages available for face, underarms, legs, bikini & more.", image: "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800&q=80", price: "From $40/session" },
+    { id: "mobile-beauty", name: "Mobile Beauty Services", description: "We bring the spa to you — at your home, office or event. Perfect for bridal parties, girls nights and pre-event prep. Book for groups!", image: "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&q=80", price: "From $45" },
+    { id: "skin-treatments", name: "Skin Treatments", description: "Facials, peels and skin-enhancing treatments to keep your complexion glowing year-round. Customized to your skin type and goals.", image: "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=800&q=80", price: "From $60" },
+  ],
+  reviews: [
+    { name: "Hillary C.", text: "Best spray tan I've ever had — so natural! She matched my skin tone perfectly and the results lasted over a week. Will never go to a salon again.", rating: 5 },
+    { name: "Jess M.", text: "So convenient having her come to my house. The laser package is amazing value and I've already seen huge results after just 3 sessions!", rating: 5 },
+    { name: "Alyssa R.", text: "Booked her for my bachelorette party — she came to our Airbnb and did spray tans for everyone. So fun and professional!", rating: 5 },
+  ],
+}
